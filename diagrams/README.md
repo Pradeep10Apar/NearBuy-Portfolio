@@ -11,7 +11,7 @@ Architecture and flow diagrams for NearBuy. See [`../ARCHITECTURE.md`](../ARCHIT
 | `order-payment-flow.png` | Order creation → Razorpay checkout → verify → webhook |
 | `store-onboarding-flow.png` | Owner apply → Admin review → Store live |
 | `data-model.png` | Collections & relationships (ERD) |
-| `deployment-topology.png` | Ingress → FastAPI (stateless) + SPA + MongoDB |
+| `deployment-topology.png` | Ingress → RESTAPI (stateless) + SPA + MongoDB |
 
 ## Editable source diagrams (Mermaid)
 
@@ -21,7 +21,7 @@ You can render these directly on GitHub.
 ```mermaid
 flowchart TD
     C[Clients: Customer / Store / Staff / Admin<br/>React 19 PWA]
-    C -->|HTTPS REST /api · JWT| API[FastAPI Backend]
+    C -->|HTTPS REST /api · JWT| API[REST API Backend]
     API --> DB[(MongoDB<br/>multi-tenant)]
     API --> T[Twilio Verify<br/>SMS OTP]
     API --> R[Razorpay<br/>Payments + Webhooks]
@@ -43,7 +43,7 @@ flowchart TD
 ```mermaid
 sequenceDiagram
     participant Cust as Customer
-    participant API as FastAPI
+    participant API as RESTAPI
     participant RZP as Razorpay
     Cust->>API: POST /orders (validate min, compute fees)
     Cust->>API: POST /payments/razorpay/create-order
