@@ -1,4 +1,5 @@
 # NearBuy — Hyperlocal Grocery Delivery SaaS
+NearBuy Repo is a private repo since it's in Production. This Repo has all the portfolio details about that Repo. Such as Architecture, Scope, Tech Stack, Busine Model and Revenue Model etc.
 
 > A production-ready, multi-tenant SaaS platform for **hyperlocal grocery delivery inside residential townships** — think "Blinkit for your gated community." One platform serves many townships, each with multiple independent grocery stores, staff, and residents.
 
