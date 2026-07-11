@@ -6,7 +6,7 @@ Architecture and flow diagrams for NearBuy. See [`../ARCHITECTURE.md`](../ARCHIT
 
 | File | Diagram |
 |------|---------|
-| `system-architecture.png` | 3-tier overview (PWA → FastAPI → MongoDB / Twilio / Razorpay) |
+| `system-architecture.png` | 3-tier overview (PWA → REST API → MongoDB / Twilio / Razorpay) |
 | `multi-tenancy-model.png` | Platform → Township → Store → Products/Orders hierarchy |
 | `order-payment-flow.png` | Order creation → Razorpay checkout → verify → webhook |
 | `store-onboarding-flow.png` | Owner apply → Admin review → Store live |
